@@ -16,7 +16,7 @@ $options = [
 
 try {
     $pdo = new PDO($dsn, $user, $pass, $options);
-    echo "Ligação bem sucedida!\n";
+    //echo "Ligação bem sucedida!\n";
 } catch (PDOException $e) {
     echo "Erro: " . $e->getMessage();
 }
